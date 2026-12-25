@@ -1,0 +1,23 @@
+[theme]
+base = "light"
+primaryColor = "#242628"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F5"
+textColor = "#202224"
+font = "sans serif"
+borderColor = "#DADCDD"
+baseRadius = "0.375rem"
+
+[server]
+showEmailPrompt = false
+address = "127.0.0.1"
+port = 8501
+maxUploadSize = 20
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[client]
+toolbarMode = "minimal"
